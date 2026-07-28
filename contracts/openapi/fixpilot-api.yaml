@@ -1,0 +1,19 @@
+openapi: 3.1.0
+info:
+  title: FixPilot AI Public API
+  version: 0.1.0
+servers:
+  - url: https://api.fixpilot-ai.test
+paths:
+  /api/v1/auth/login:
+    post:
+      summary: Authenticate a user
+      responses:
+        '200':
+          description: Authenticated
+  /api/v1/incidents:
+    get:
+      summary: List incidents
+      responses:
+        '200':
+          description: Incident list

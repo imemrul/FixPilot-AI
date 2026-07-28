@@ -1,0 +1,7 @@
+{
+  "name": "@fixpilot/ingestion-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Telemetry intake and anomaly detection service"
+}
+

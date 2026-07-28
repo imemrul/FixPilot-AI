@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fixpilot.ai/contracts/events/remediation-proposed.payload.schema.json",
+  "type": "object",
+  "required": [
+    "incident_id",
+    "remediation_id",
+    "risk_level",
+    "action_type",
+    "target_service",
+    "target_environment",
+    "requires_approval_count"
+  ],
+  "properties": {
+    "incident_id": { "type": "string" },
+    "remediation_id": { "type": "string" },
+    "risk_level": { "type": "string", "enum": ["low", "medium", "high", "critical"] },
+    "action_type": { "type": "string" },
+    "target_service": { "type": "string" },
+    "target_environment": { "type": "string" },
+    "requires_approval_count": { "type": "integer", "minimum": 1 }
+  },
+  "additionalProperties": false
+}
+

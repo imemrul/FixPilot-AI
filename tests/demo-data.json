@@ -1,0 +1,26 @@
+{
+  "tenant": {
+    "id": "tenant-acme",
+    "slug": "acme-payments",
+    "name": "Acme Payments"
+  },
+  "users": [
+    {
+      "id": "user-owner",
+      "role": "owner"
+    },
+    {
+      "id": "user-commander",
+      "role": "incident_commander"
+    },
+    {
+      "id": "user-approver",
+      "role": "approver"
+    }
+  ],
+  "deployment": {
+    "service": "payment-api",
+    "version": "v2.4.1",
+    "environment": "production"
+  }
+}

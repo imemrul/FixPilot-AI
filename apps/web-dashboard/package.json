@@ -1,0 +1,7 @@
+{
+  "name": "@fixpilot/web-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Next.js dashboard for FixPilot AI"
+}
+

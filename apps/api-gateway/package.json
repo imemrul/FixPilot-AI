@@ -1,0 +1,10 @@
+{
+  "name": "@fixpilot/api-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NestJS API gateway for FixPilot AI",
+  "engines": {
+    "node": ">=22"
+  }
+}
+

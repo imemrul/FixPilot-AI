@@ -1,0 +1,10 @@
+{
+  "name": "fixpilot/identity-service",
+  "type": "project",
+  "description": "FixPilot AI identity and RBAC service.",
+  "require": {
+    "php": "^8.3",
+    "laravel/framework": "^11.0"
+  }
+}
+

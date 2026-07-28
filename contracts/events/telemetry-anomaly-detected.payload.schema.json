@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fixpilot.ai/contracts/events/telemetry-anomaly-detected.payload.schema.json",
+  "type": "object",
+  "required": [
+    "service",
+    "environment",
+    "anomaly_type",
+    "metric_name",
+    "baseline_value",
+    "current_value",
+    "observed_window_minutes"
+  ],
+  "properties": {
+    "service": { "type": "string" },
+    "environment": { "type": "string" },
+    "anomaly_type": { "type": "string" },
+    "metric_name": { "type": "string" },
+    "baseline_value": { "type": "number" },
+    "current_value": { "type": "number" },
+    "observed_window_minutes": { "type": "integer", "minimum": 1 }
+  },
+  "additionalProperties": false
+}
+

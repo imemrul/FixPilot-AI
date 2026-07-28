@@ -1,0 +1,7 @@
+{
+  "name": "@fixpilot/notification-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Slack and email notification service"
+}
+

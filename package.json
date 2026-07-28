@@ -1,0 +1,28 @@
+{
+  "name": "fixpilot-ai",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AI-powered production incident response platform built with Laravel, NestJS, FastAPI, RabbitMQ, Redis, OpenTelemetry, Docker and Kubernetes.",
+  "workspaces": [
+    "apps/api-gateway",
+    "apps/ingestion-service",
+    "apps/notification-service",
+    "apps/remediation-service",
+    "apps/web-dashboard",
+    "packages/event-contracts",
+    "packages/observability",
+    "packages/security",
+    "packages/ui"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "contracts": "python3 scripts/verify_structure.py",
+    "dashboard": "bash ./run-dashboard.sh",
+    "demo": "python3 scripts/demo_data.py && python3 scripts/demo_scenario.py",
+    "lint": "echo 'Install project toolchains to run lint jobs.'",
+    "test": "python3 scripts/verify_repo.py && PYTHONPATH=. python3 -m unittest discover -s tests/python -p 'test_*.py' -v",
+    "verify": "python3 scripts/verify_structure.py && python3 scripts/demo_data.py && python3 scripts/verify_repo.py && PYTHONPATH=. python3 -m unittest discover -s tests/python -p 'test_*.py' -v"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "@fixpilot/remediation-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Approval-aware remediation orchestration service"
+}
+

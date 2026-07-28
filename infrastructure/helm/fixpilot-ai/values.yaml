@@ -1,0 +1,6 @@
+image:
+  repository: ghcr.io/fixpilot-ai/api-gateway
+  tag: "0.1.0"
+
+replicaCount: 2
+

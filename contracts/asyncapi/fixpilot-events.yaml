@@ -1,0 +1,45 @@
+asyncapi: 3.0.0
+info:
+  title: FixPilot AI Event Bus
+  version: 0.1.0
+  description: Versioned event contracts for incident response workflows.
+channels:
+  telemetry.anomaly.detected:
+    address: telemetry.anomaly.detected
+    messages:
+      anomalyDetected:
+        $ref: '#/components/messages/AnomalyDetected'
+  incident.created:
+    address: incident.created
+    messages:
+      incidentCreated:
+        $ref: '#/components/messages/IncidentCreated'
+components:
+  messages:
+    AnomalyDetected:
+      name: telemetry.anomaly.detected.v1
+      payload:
+        type: object
+        properties:
+          service:
+            type: string
+          environment:
+            type: string
+          anomaly_type:
+            type: string
+          baseline:
+            type: number
+          current:
+            type: number
+    IncidentCreated:
+      name: incident.created.v1
+      payload:
+        type: object
+        properties:
+          incident_id:
+            type: string
+          severity:
+            type: string
+          status:
+            type: string
+
